@@ -40,4 +40,5 @@ Payez maintenant et remboursez plus tard : ne vous souciez plus des comptes du v
 
 # Profil utilisateur
 <img src="https://github.com/Backtrip-org/backtrip-mobile/blob/master/assets/images/screenshots/4.jpg" width="300">
+
 Consultez le profil de vos amis pour apprécier leurs activités !
