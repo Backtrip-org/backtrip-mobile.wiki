@@ -17,7 +17,7 @@ Profitez d'une intelligence artificielle personnalisée vous suggérant les acti
 
 Enfin, discutez en temps réel avec les participants de votre voyage !
 
-# [:earth_africa: :turtle: :elephant:](https://discordapp.com/channels/673138454917414933/673138456804720642/731507848810594357) N'oubliez rien
+# [:earth_africa: :turtle: :elephant:](https://static.nationalgeographic.fr/files/styles/image_3200/public/swiat-dysku.jpg?w=1600&h=900) N'oubliez rien
 
 <img src="https://github.com/Backtrip-org/backtrip-mobile/blob/master/assets/images/screenshots/2.jpg" width="300">
 
